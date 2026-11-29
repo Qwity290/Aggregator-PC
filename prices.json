@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.11.2026 20:24 МСК",
+  "updated_at": "29.11.2026 20:28 МСК",
   "products": [
     {
       "name": "Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC 12GB",
@@ -12,7 +12,7 @@
       "name": "Видеокарта Palit GeForce RTX 3060 Dual 12GB",
       "searchWord": "RTX 3060 12GB",
       "shop": "Яндекс Маркет",
-      "price": 50679,
+      "price": 45363,
       "inStock": true
     },
     {
@@ -40,7 +40,7 @@
       "name": "Видеокарта MSI GeForce RTX 4060 GAMING 8G",
       "searchWord": "RTX 4060",
       "shop": "Яндекс Маркет",
-      "price": 76561,
+      "price": 45363,
       "inStock": true
     },
     {
@@ -96,7 +96,7 @@
       "name": "Видеокарта Gainward RTX 4070 SUPER Ghost 12GB",
       "searchWord": "RTX 4070 SUPER",
       "shop": "Яндекс Маркет",
-      "price": 74970,
+      "price": 123838,
       "inStock": true
     },
     {
@@ -208,7 +208,7 @@
       "name": "Видеокарта Palit GeForce RTX 5080 GamingPro 16GB",
       "searchWord": "RTX 5080",
       "shop": "Яндекс Маркет",
-      "price": 245520,
+      "price": 265320,
       "inStock": true
     },
     {
@@ -292,7 +292,7 @@
       "name": "Видеокарта ASRock Radeon RX 7800 XT Steel Legend",
       "searchWord": "RX 7800 XT",
       "shop": "Яндекс Маркет",
-      "price": 71332,
+      "price": 57421,
       "inStock": true
     },
     {
@@ -320,7 +320,7 @@
       "name": "Видеокарта ASRock Radeon RX 7900 XTX Phantom Gaming",
       "searchWord": "RX 7900 XTX",
       "shop": "Яндекс Маркет",
-      "price": 128633,
+      "price": 116820,
       "inStock": true
     },
     {
@@ -376,7 +376,7 @@
       "name": "Процессор AMD Ryzen 7 5700X3D AM4 OEM",
       "searchWord": "Ryzen 7 5700X3D",
       "shop": "Яндекс Маркет",
-      "price": 19043,
+      "price": 22626,
       "inStock": true
     },
     {
@@ -404,7 +404,7 @@
       "name": "Процессор AMD Ryzen 5 7500F AM5 OEM",
       "searchWord": "Ryzen 5 7500F",
       "shop": "Яндекс Маркет",
-      "price": 12202,
+      "price": 12871,
       "inStock": true
     },
     {
@@ -432,7 +432,7 @@
       "name": "Процессор AMD Ryzen 7 7800X3D OEM",
       "searchWord": "Ryzen 7 7800X3D",
       "shop": "Яндекс Маркет",
-      "price": 87758,
+      "price": 63773,
       "inStock": true
     },
     {
