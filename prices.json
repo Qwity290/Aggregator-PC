@@ -1,5 +1,5 @@
 {
-  "updated_at": "29.11.2026 20:28 МСК",
+  "updated_at": "01.12.2026 01:00 МСК",
   "products": [
     {
       "name": "Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC 12GB",
@@ -40,7 +40,7 @@
       "name": "Видеокарта MSI GeForce RTX 4060 GAMING 8G",
       "searchWord": "RTX 4060",
       "shop": "Яндекс Маркет",
-      "price": 45363,
+      "price": 42670,
       "inStock": true
     },
     {
@@ -96,7 +96,7 @@
       "name": "Видеокарта Gainward RTX 4070 SUPER Ghost 12GB",
       "searchWord": "RTX 4070 SUPER",
       "shop": "Яндекс Маркет",
-      "price": 123838,
+      "price": 93011,
       "inStock": true
     },
     {
@@ -320,7 +320,7 @@
       "name": "Видеокарта ASRock Radeon RX 7900 XTX Phantom Gaming",
       "searchWord": "RX 7900 XTX",
       "shop": "Яндекс Маркет",
-      "price": 116820,
+      "price": 113850,
       "inStock": true
     },
     {
@@ -460,7 +460,7 @@
       "name": "Процессор AMD Ryzen 7 9700X AM5 OEM",
       "searchWord": "Ryzen 7 9700X",
       "shop": "Яндекс Маркет",
-      "price": 31924,
+      "price": 31925,
       "inStock": true
     },
     {
