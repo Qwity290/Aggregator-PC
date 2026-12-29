@@ -1,5 +1,5 @@
 {
-  "updated_at": "28.12.2026 22:46 МСК",
+  "updated_at": "29.12.2026 20:00 МСК",
   "products": [
     {
       "name": "Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC 12GB",
@@ -68,7 +68,7 @@
       "name": "Видеокарта MSI GeForce RTX 4060 Ti VENTUS 2X 8G",
       "searchWord": "RTX 4060 Ti",
       "shop": "Яндекс Маркет",
-      "price": 81372,
+      "price": 78060,
       "inStock": true
     },
     {
@@ -96,7 +96,7 @@
       "name": "Видеокарта Gainward RTX 4070 SUPER Ghost 12GB",
       "searchWord": "RTX 4070 SUPER",
       "shop": "Яндекс Маркет",
-      "price": 104888,
+      "price": 103743,
       "inStock": true
     },
     {
@@ -124,7 +124,7 @@
       "name": "Видеокарта MSI GeForce RTX 4080 SUPER VENTUS 3X",
       "searchWord": "RTX 4080 SUPER",
       "shop": "Яндекс Маркет",
-      "price": 129308,
+      "price": 195426,
       "inStock": true
     },
     {
@@ -152,7 +152,7 @@
       "name": "Видеокарта Palit GeForce RTX 4090 GameRock 24GB",
       "searchWord": "RTX 4090",
       "shop": "Яндекс Маркет",
-      "price": 283140,
+      "price": 212354,
       "inStock": true
     },
     {
@@ -292,7 +292,7 @@
       "name": "Видеокарта ASRock Radeon RX 7800 XT Steel Legend",
       "searchWord": "RX 7800 XT",
       "shop": "Яндекс Маркет",
-      "price": 73458,
+      "price": 56924,
       "inStock": true
     },
     {
@@ -348,7 +348,7 @@
       "name": "Процессор AMD Ryzen 5 5600 AM4 OEM",
       "searchWord": "Ryzen 5 5600",
       "shop": "Яндекс Маркет",
-      "price": 11857,
+      "price": 11354,
       "inStock": true
     },
     {
@@ -432,7 +432,7 @@
       "name": "Процессор AMD Ryzen 7 7800X3D OEM",
       "searchWord": "Ryzen 7 7800X3D",
       "shop": "Яндекс Маркет",
-      "price": 82026,
+      "price": 64027,
       "inStock": true
     },
     {
@@ -460,7 +460,7 @@
       "name": "Процессор AMD Ryzen 7 9700X AM5 OEM",
       "searchWord": "Ryzen 7 9700X",
       "shop": "Яндекс Маркет",
-      "price": 30300,
+      "price": 30402,
       "inStock": true
     },
     {
@@ -488,7 +488,7 @@
       "name": "Оперативная память Foxline 32GB DDR5-5600",
       "searchWord": "DDR5 32GB",
       "shop": "Яндекс Маркет",
-      "price": 37397,
+      "price": 37023,
       "inStock": true
     },
     {
