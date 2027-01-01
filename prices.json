@@ -1,5 +1,5 @@
 {
-  "updated_at": "31.12.2026 19:59 МСК",
+  "updated_at": "01.01.2027 20:07 МСК",
   "products": [
     {
       "name": "Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC 12GB",
@@ -68,7 +68,7 @@
       "name": "Видеокарта MSI GeForce RTX 4060 Ti VENTUS 2X 8G",
       "searchWord": "RTX 4060 Ti",
       "shop": "Яндекс Маркет",
-      "price": 79094,
+      "price": 76143,
       "inStock": true
     },
     {
@@ -208,7 +208,7 @@
       "name": "Видеокарта Palit GeForce RTX 5080 GamingPro 16GB",
       "searchWord": "RTX 5080",
       "shop": "Яндекс Маркет",
-      "price": 262096,
+      "price": 283140,
       "inStock": true
     },
     {
@@ -292,7 +292,7 @@
       "name": "Видеокарта ASRock Radeon RX 7800 XT Steel Legend",
       "searchWord": "RX 7800 XT",
       "shop": "Яндекс Маркет",
-      "price": 58361,
+      "price": 66859,
       "inStock": true
     },
     {
@@ -320,7 +320,7 @@
       "name": "Видеокарта ASRock Radeon RX 7900 XTX Phantom Gaming",
       "searchWord": "RX 7900 XTX",
       "shop": "Яндекс Маркет",
-      "price": 132957,
+      "price": 130784,
       "inStock": true
     },
     {
@@ -376,7 +376,7 @@
       "name": "Процессор AMD Ryzen 7 5700X3D AM4 OEM",
       "searchWord": "Ryzen 7 5700X3D",
       "shop": "Яндекс Маркет",
-      "price": 26287,
+      "price": 27725,
       "inStock": true
     },
     {
@@ -460,7 +460,7 @@
       "name": "Процессор AMD Ryzen 7 9700X AM5 OEM",
       "searchWord": "Ryzen 7 9700X",
       "shop": "Яндекс Маркет",
-      "price": 36565,
+      "price": 36577,
       "inStock": true
     },
     {
@@ -488,7 +488,7 @@
       "name": "Оперативная память Foxline 32GB DDR5-5600",
       "searchWord": "DDR5 32GB",
       "shop": "Яндекс Маркет",
-      "price": 49423,
+      "price": 40937,
       "inStock": true
     },
     {
