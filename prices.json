@@ -1,5 +1,5 @@
 {
-  "updated_at": "01.01.2027 20:07 МСК",
+  "updated_at": "02.01.2027 19:00 МСК",
   "products": [
     {
       "name": "Видеокарта MSI GeForce RTX 3060 VENTUS 2X OC 12GB",
@@ -124,7 +124,7 @@
       "name": "Видеокарта MSI GeForce RTX 4080 SUPER VENTUS 3X",
       "searchWord": "RTX 4080 SUPER",
       "shop": "Яндекс Маркет",
-      "price": 247634,
+      "price": 195426,
       "inStock": true
     },
     {
@@ -208,7 +208,7 @@
       "name": "Видеокарта Palit GeForce RTX 5080 GamingPro 16GB",
       "searchWord": "RTX 5080",
       "shop": "Яндекс Маркет",
-      "price": 283140,
+      "price": 238738,
       "inStock": true
     },
     {
@@ -292,7 +292,7 @@
       "name": "Видеокарта ASRock Radeon RX 7800 XT Steel Legend",
       "searchWord": "RX 7800 XT",
       "shop": "Яндекс Маркет",
-      "price": 66859,
+      "price": 57639,
       "inStock": true
     },
     {
@@ -376,7 +376,7 @@
       "name": "Процессор AMD Ryzen 7 5700X3D AM4 OEM",
       "searchWord": "Ryzen 7 5700X3D",
       "shop": "Яндекс Маркет",
-      "price": 27725,
+      "price": 25303,
       "inStock": true
     },
     {
@@ -404,7 +404,7 @@
       "name": "Процессор AMD Ryzen 5 7500F AM5 OEM",
       "searchWord": "Ryzen 5 7500F",
       "shop": "Яндекс Маркет",
-      "price": 13167,
+      "price": 13516,
       "inStock": true
     },
     {
@@ -460,7 +460,7 @@
       "name": "Процессор AMD Ryzen 7 9700X AM5 OEM",
       "searchWord": "Ryzen 7 9700X",
       "shop": "Яндекс Маркет",
-      "price": 36577,
+      "price": 36571,
       "inStock": true
     },
     {
@@ -488,7 +488,7 @@
       "name": "Оперативная память Foxline 32GB DDR5-5600",
       "searchWord": "DDR5 32GB",
       "shop": "Яндекс Маркет",
-      "price": 40937,
+      "price": 37023,
       "inStock": true
     },
     {
@@ -516,7 +516,7 @@
       "name": "SSD диск ADATA Legend 960 1 ТБ M.2",
       "searchWord": "SSD 1TB",
       "shop": "Яндекс Маркет",
-      "price": 9744,
+      "price": 10654,
       "inStock": true
     },
     {
